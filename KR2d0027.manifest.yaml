@@ -1,0 +1,217 @@
+canonical_identifier: bkk:krp/KR2d0027/v1
+canonical_location: https://kanripo.org/bkk/KR2d0027/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 十七史蒙求
+  identifiers:
+    krp: KR2d0027
+  tags:
+    tls-internal: swl
+    kr-categories: KR2d
+  source:
+    repository: tls-texts
+    path: data/tls/KR2d0027.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR2d0027_001.yaml, hash: 'sha256:ae2b9067c72ab7a85f9cfc52a20ff3c25f014dbeaabb9f4f5b7b06e02e9d7757'}
+  - {seq: 2, filename: KR2d0027_002.yaml, hash: 'sha256:497a1fc2da0a2b4577d8f1f79753a38b19feff8a1abb9ff2bf48ccc55b075a9a'}
+  - {seq: 3, filename: KR2d0027_003.yaml, hash: 'sha256:5d420b596cbf89ede18b1fc6e12d4ac61b8d8fc81f612a848b1f440f67022be5'}
+  - {seq: 4, filename: KR2d0027_004.yaml, hash: 'sha256:e3d1ad09169849c54bc55d029ab4a6724beb5fe5b9c0ff3df82343d3a9faefa6'}
+  - {seq: 5, filename: KR2d0027_005.yaml, hash: 'sha256:29c2af8d6eb6cb52e83bddfd42d478935a02747d729041372c94139861e651eb'}
+  - {seq: 6, filename: KR2d0027_006.yaml, hash: 'sha256:95c2b3278c236b301585256870f4bee1789c53c7f6b8fc37a4d4cdd93f857c5a'}
+  - {seq: 7, filename: KR2d0027_007.yaml, hash: 'sha256:895dc2e7abb9f1b48fec8d2df59cd26c829315844c50999087ddcb0cf37d0567'}
+  - {seq: 8, filename: KR2d0027_008.yaml, hash: 'sha256:9c862455c0f6d57469380137af70749859bbd62d049df797f3597e12724df99a'}
+  - {seq: 9, filename: KR2d0027_009.yaml, hash: 'sha256:1cca12f917c1253444bde9592adaa6a3f30886d88aa0123ee15db27011c0b6bf'}
+  - {seq: 10, filename: KR2d0027_010.yaml, hash: 'sha256:34b185222147c58eafc1a223c01cccdeb26930ba81f58bae56f98d8e600309ee'}
+  - {seq: 11, filename: KR2d0027_011.yaml, hash: 'sha256:31051dbb7952c4ffb057a4e5be9fa6145742309d96666daf5833665a09ce193f'}
+  - {seq: 12, filename: KR2d0027_012.yaml, hash: 'sha256:9a717fed49cdc4adfb64c9c97836168a208de3587e951c604030d2d74db5faeb'}
+  - {seq: 13, filename: KR2d0027_013.yaml, hash: 'sha256:49d6982c508fc701d98e37aed886b404817caf0f3ef5fa30f2a7aa93db67e132'}
+  - {seq: 14, filename: KR2d0027_014.yaml, hash: 'sha256:c9603ec2d84ab7f627266e8663adf69a52272df5ea57b293516a6158b2cdd547'}
+  - {seq: 15, filename: KR2d0027_015.yaml, hash: 'sha256:4f993cbb1cd1a0bfd5913ba8969a86e9f505e5a07a33bd75447f410780165ba2'}
+  - {seq: 16, filename: KR2d0027_016.yaml, hash: 'sha256:4819df5749ed2d78503df3456cde44be3e14ca2a9c00a54516167412dff1b56d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2d0027_001.markers.yaml, hash: 'sha256:9d4542bb4fb3e0453c22410ef5075d8047a6046ccc5abed88f06cfa89bfeb177'}
+  - {seq: 2, role: markers, filename: assets/KR2d0027_002.markers.yaml, hash: 'sha256:311e4c2aa8bb2c21d0983bc962aef2b312ad0e47578ba0d11500a89373e15f15'}
+  - {seq: 3, role: markers, filename: assets/KR2d0027_003.markers.yaml, hash: 'sha256:69333b6a8e0a9e4866d8555f127c5654f900becf0a205deae1135b81b0388c31'}
+  - {seq: 4, role: markers, filename: assets/KR2d0027_004.markers.yaml, hash: 'sha256:f25fc06c300a8d803cfc99ccdc4c9a01d9ea835ae96ba725fea2138d3b8e264c'}
+  - {seq: 5, role: markers, filename: assets/KR2d0027_005.markers.yaml, hash: 'sha256:48b4afb9b99922641995f9e23adbf4785ac0a79cee45378e040c9813374c25b9'}
+  - {seq: 6, role: markers, filename: assets/KR2d0027_006.markers.yaml, hash: 'sha256:3c64df417f4d502e9785627dac56074acdea7fa83870e2bdf9afc2a611ed1c3b'}
+  - {seq: 7, role: markers, filename: assets/KR2d0027_007.markers.yaml, hash: 'sha256:cf24fef07f1c2958301f15df2ad41386ec96c95818d21a7456c8c25cc7762587'}
+  - {seq: 8, role: markers, filename: assets/KR2d0027_008.markers.yaml, hash: 'sha256:d590172239a8879e337c63f9c0eba0a68401a0d2bd722c0e7d47d91f2ea1b07b'}
+  - {seq: 9, role: markers, filename: assets/KR2d0027_009.markers.yaml, hash: 'sha256:0859d04795cbdaf7858f55b674ec8d2c5938ab47dfa0d32f7f9612d6eefe64c9'}
+  - {seq: 10, role: markers, filename: assets/KR2d0027_010.markers.yaml, hash: 'sha256:606383aa6a15972556b41884af5b92c1f352677784d69397ae4df46bdedc23c1'}
+  - {seq: 11, role: markers, filename: assets/KR2d0027_011.markers.yaml, hash: 'sha256:7d68161efee6b08c8feed5e35d9ca4677096fd34b331234f7ab74ba6a6962b18'}
+  - {seq: 12, role: markers, filename: assets/KR2d0027_012.markers.yaml, hash: 'sha256:536d97c84b25e8757b4bc2a057fd0e63c25c97306559ac86e68609dacf5581f6'}
+  - {seq: 13, role: markers, filename: assets/KR2d0027_013.markers.yaml, hash: 'sha256:05cb0edf6a3151259f2c0982bb4d0172b8a872e9944c1d3e2f42f14e22749222'}
+  - {seq: 14, role: markers, filename: assets/KR2d0027_014.markers.yaml, hash: 'sha256:1bade4e423deb042764576190a74223f92ad661829576daba36ac1e49062eaae'}
+  - {seq: 15, role: markers, filename: assets/KR2d0027_015.markers.yaml, hash: 'sha256:213ee234f32c0fb8a3f65c83e92597fb2e9e1fe336e421cf5c32e0dd4228a250'}
+  - {seq: 16, role: markers, filename: assets/KR2d0027_016.markers.yaml, hash: 'sha256:a08d3ab4230bbddd2e22bd963ca0057c996667011944fe6e762f2622515460bc'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2d0027_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 4225
+  label: 宋璟第一李廣無雙
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR2d0027_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 3707
+  label: 石苞當相衛青封侯
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR2d0027_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 3841
+  label: 江湖散人煙波釣徒
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR2d0027_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 3806
+  label: 太宗吞蝗沙穆禱螟
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR2d0027_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 3990
+  label: 郭伋時雨季晟雷霆
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR2d0027_CHANT_006-1a.1-h
+    span:
+    - body
+    - 0
+    - 4378
+  label: 成侯舉士翟黃進賢
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR2d0027_CHANT_007-1a.1-h
+    span:
+    - body
+    - 0
+    - 4124
+  label: 太宗怒範漢文責唐
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR2d0027_CHANT_008-1a.1-h
+    span:
+    - body
+    - 0
+    - 4325
+  label: 廖居郭北王隱牆東
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR2d0027_CHANT_009-1a.1-h
+    span:
+    - body
+    - 0
+    - 3658
+  label: 瑾明雙闕樗讖兩宮
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR2d0027_CHANT_010-1a.1-h
+    span:
+    - body
+    - 0
+    - 4381
+  label: 燕師郭隗齊禮鄙人
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR2d0027_CHANT_011-1a.1-h
+    span:
+    - body
+    - 0
+    - 4893
+  label: 潘璋嗜酒魯望品茶
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR2d0027_CHANT_012-1a.1-h
+    span:
+    - body
+    - 0
+    - 4635
+  label: 闞澤儒學桓榮帝師
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR2d0027_CHANT_013-1a.1-h
+    span:
+    - body
+    - 0
+    - 4128
+  label: 唐明友悌漢文不容
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR2d0027_CHANT_014-1a.1-h
+    span:
+    - body
+    - 0
+    - 4428
+  label: 項羽破釜孟明焚舟
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR2d0027_CHANT_015-1a.1-h
+    span:
+    - body
+    - 0
+    - 6187
+  label: 訏歊粱稷陸王鑑霜
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR2d0027_CHANT_016-1a.1-h
+    span:
+    - body
+    - 0
+    - 5112
+  label: 孟光操作少君挽提
+  type: section
+  level: 1
+hash: sha256:a1bf772279709e77dc5d4546647b4ef0f9c843e240f8670c07a029c743ed53d3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
